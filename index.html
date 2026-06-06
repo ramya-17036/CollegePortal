@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        
+        nav a:hover{
+            color: yellow ;
+            transform: scale(1.1);
+        }
+        nav a{
+            text-decoration: none;
+            font-size: 20px;
+            transition: 0.3s;
+            
+        }
+        footer a:hover{
+    color: yellow !important;
+}
+    </style>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body style="background-color: azure;">
+    <div class="bg-dark p-4 ">
+        <nav class="d-flex  justify-content-between align-items-center gap-3">
+            <div class="d-flex align-items-center gap-3">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUf6bZTFHuQeB7LWcCbxY-QJ7JScWCDsP3Ow&s" alt="logo" style="height: 50px; width: 50px; border-radius: 50%;">
+            <h1 class="text-light m-0">College Portal</h1>
+            </div>
+
+        <div class="d-flex align-items-center gap-4">
+            <a href="#" class="link-light text-decoration-none">Home</a>
+        <a href="#" class="link-light text-decoration-none">About</a>
+        <div class="dropdown">
+    <a href="#" 
+       class="link-light text-decoration-none dropdown-toggle"
+       data-bs-toggle="dropdown">
+       Courses
+    </a>
+
+    <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="#">CSE</a></li>
+        <li><a class="dropdown-item" href="#">ECE</a></li>
+        <li><a class="dropdown-item" href="#">EEE</a></li>
+        <li><a class="dropdown-item" href="#">IT</a></li>
+    </ul>
+</div>
+        <a href="contact.html" class="link-light text-decoration-none">Contact</a>
+        <button class="btn btn-warning ">Login</button>
+        </div>
+        
+    </nav>
+    </div>
+          <!--Hero Section-->
+          <section  class="container-fluid text-center ">
+            <div class="p-4">
+                <h1>Welcome to Student Management Portal</h1>
+                 <p class="text-secondary">Manage student registrations, attendance, academic records, and communication through a modern and responsive platform.</p>
+                 <div class="mt-5">
+                    <button class="btn btn-primary" ><a href="register.html" class="text-decoration-none text-light">Register</a></button>
+                 </div> 
+            </div>
+          </section>
+          <!--cards section-->
+          <div class="container mt-3">
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="card h-100 shadow text-center">
+                    <img src="data:image/webp;base64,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" class="card-img-top" alt="">
+                    <div class="card-body">
+                        <h4 class="card-title">Student Registration</h4>
+                        <p class="card-text">
+                            Easily register students and maintain their academic records digitally.
+                        </p>
+                        <button class="btn btn-success">Learn More</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 shadow text-center">
+                    <img src="https://th.bing.com/th/id/OIP.Je2TJ3D2WJ9TvhDLcnSZrQHaEK?w=321&h=180&c=7&r=0&o=7&pid=1.7&rm=3" class="card-img-top" alt="">
+                    <div class="card-body">
+                        <h4 class="card-title">Attendance Management</h4>
+                        <p class="card-text">
+                            Track attendance efficiently and generate attendance reports instantly.
+                        </p>
+                        <button class="btn btn-success">Learn More</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 shadow text-center">
+                    <img src="data:image/webp;base64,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" class="card-img-top" alt="">
+                    <div class="card-body">
+                        <h4 class="card-title">Result Management</h4>
+                        <p class="card-text">
+                            View, update and publish student examination results securely.
+                        </p>
+                        <button class="btn btn-success">Learn More</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <!-- Footer -->
+    <footer class="text-center bg-dark text-white py-4 mt-4">
+        <p class="mt-5 ">
+            © 2025 Student Management Portal.
+            All Rights Reserved.
+        </p>
+
+        <div class="text-white text-decoration-none d-flex justify-content-center gap-4">
+            <a href="#" class="text-white text-decoration-none" ><i class="bi bi-facebook"></i> Facebook</a>
+            <a href="#" class="text-white text-decoration-none"><i class="bi bi-instagram"></i> Instagram</a>
+            <a href="#" class="text-white text-decoration-none"><i class="bi bi-twitter-x"></i> Twitter</a>
+            <a href="#" class="text-white text-decoration-none "><i class="bi bi-linkedin"></i> LinkedIn</a>
+        </div>
+    </footer>
+    
+</body>
+</html>
